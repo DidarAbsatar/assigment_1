@@ -5,9 +5,9 @@ import java.io.File;
 import java.io.FileNotFoundException;
 import java.util.Scanner;
 
-public class MyApplication {
+public class Main {
     public static void main(String[] args) throws FileNotFoundException {
-        File file = new File("/Users/a.khaimuldin/IdeaProjects/assignment1se2313/src/source");
+        File file = new File("C:\\Users\\didar\\IdeaProjects\\assigment_1\\src\\source");
 
         Scanner sc = new Scanner(file);
         Shape shape = new Shape();
@@ -20,8 +20,8 @@ public class MyApplication {
             shape.addPoint(point);
         }
 
-        System.out.println(shape.calculatePerimeter());
-        System.out.println(shape.getAverageSide());
-        System.out.println(shape.getLongest());
+        System.out.println("Perimetr = "+shape.calculatePerimeter());
+        System.out.println("Average side = "+shape.getAverageSide());
+        System.out.println("longest side = "+shape.getLongest());
     }
 }
